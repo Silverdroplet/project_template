@@ -4,9 +4,9 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Project title:** How accurately can a listing's stated requirements and job title predict its hourly ceiling rate on GSA schedule contracts, for vendors the model has not seen?[Replace with your project title]
+- **Team members:** Marilyn Ross, Jiei Ota, Maya Dias.
+- **Repository URL:** [\[Replace with the URL of your team's fork\]](https://github.com/Silverdroplet/project_template)
 
 ## Repository structure
 
